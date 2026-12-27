@@ -1,5 +1,7 @@
 # TheZeldaFiles — Recomps and Emulators
 
+> **Heads-up on AI:** AI only helped write some of the filler text between the data. I picked every single recompile, port, reconstruction, and emulator in this list myself, and I heavily checked and fixed the doc. If you hate AI wording that much, honestly just click off and move on.
+
 Preservation catalog and reference guide for **23 *The Legend of Zelda* and *Hyrule Warriors* releases**, from the 1986 NES original through 2026 Nintendo Switch 2 exclusives. Each entry pairs the newest official release with its best native PC static recompilation, decompilation port, clean-room reconstruction, or emulator, plus ROM/recomp sizes and storage headroom notes.
 
 The repository includes **8 export formats** so you can read, search, edit, or archive the guide in whatever format fits your workflow.
