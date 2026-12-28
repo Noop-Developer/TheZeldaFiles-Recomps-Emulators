@@ -1,4 +1,4 @@
-# TheZeldaFiles — Recomps and Emulators
+# TheZeldaFiles - Recomps and Emulators
 
 > [!IMPORTANT]
 > # ⚠️ MESSAGE ABOUT AI USAGE!
